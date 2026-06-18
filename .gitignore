@@ -1,0 +1,48 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+.expo/
+dist/
+web-build/
+.bundle/
+
+# Android
+android/
+*.keystore
+!debug.keystore
+
+# iOS
+ios/
+*.orig.*
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Buck
+buck-out/
+\.buckd/
+*.keystore
+
+# Gradle
+.gradle/
+build/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary
+TmpAGM/
